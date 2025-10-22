@@ -1,0 +1,861 @@
+{
+  "Links_arr": [
+    {
+      "id": "1",
+      "ten_loai": "Trang chủ"
+    },
+    {
+      "id": "2",
+      "ten_loai": "Giới thiệu"
+    },
+    {
+      "id": "3",
+      "ten_loai": "Sản phẩm"
+    },
+    {
+      "id": "4",
+      "ten_loai": "Cẩm nang ẩm thực"
+    },
+    {
+      "id": "5",
+      "ten_loai": "Liên hệ"
+    }
+  ],
+  "seaFoodProducts": [
+    {
+      "id": "1",
+      "id_loai": 1,
+      "ten_sp": "Cá hồi xông khói",
+      "xuat_xu": "Việt Nam",
+      "gia": 269000,
+      "hinh": "./img/cahoixongkhoi.webp",
+      "ten_loai": "Hải sản đông lạnh",
+      "hinh_phu": [
+        "./img/tom-cang-xanh-2de015440edc4ddea5460b3e7883041f-1024x1024.webp",
+        "./img/tom2.webp",
+        "./img/tom3.webp",
+        "./img/tom4.webp"
+      ],
+      "gia_goc": 330000,
+      "gia_giam": 269000,
+      "tiet_kiem": 70000,
+      "quycach": "Size 13 - 15 con/kg",
+      "tinh_trang": "Giao sống nước kèm oxi",
+      "diadiem": "Tỉnh Bến Tre - Việt Nam",
+      "hsd_baoquan": "24 tháng kể từ NSX, bảo quản nhiệt độ tốt nhất từ -18°C",
+      "luu_y": "Chênh lệch trọng lượng cắt cho phép +/- 5%",
+      "so_luong": 1
+    },
+    {
+      "id": "2",
+      "id_loai": 2,
+      "ten_sp": "Cá hồi cắt khoanh",
+      "xuat_xu": "Chile",
+      "gia": 160000,
+      "hinh": "./img/catkhoanh.webp",
+      "ten_loai": "Hải sản đông lạnh",
+      "hinh_phu": [
+        "./img/catkhoanh1.webp",
+        "./img/catkhoanh2.webp",
+        "./img/catkhoanh3.webp",
+        "./img/catkhoanh4.webp"
+      ],
+      "gia_goc": 200000,
+      "gia_giam": 160000,
+      "tiet_kiem": 40000,
+      "quycach": "Cắt khoanh, 2 lát/kg",
+      "tinh_trang": "Đông lạnh bảo quản chân không",
+      "diadiem": "Thành phố Hồ Chí Minh - Việt Nam",
+      "hsd_baoquan": "12 tháng kể từ NSX, bảo quản ở nhiệt độ -18°C",
+      "luu_y": "Không rã đông nhiều lần để tránh mất chất lượng sản phẩm",
+      "so_luong": 1
+    },
+    {
+      "id": "3",
+      "id_loai": 2,
+      "ten_sp": "Cá Hồi Nguyên Con Tươi",
+      "xuat_xu": "Na Uy",
+      "gia": 590000,
+      "hinh": "./img/cahoituoi.webp",
+      "ten_loai": "Nhập khẩu",
+      "hinh_phu": [
+        "./img/cahoituoi1.webp",
+        "./img/cahoituoi2.webp",
+        "./img/cahoituoi3.webp",
+        "./img/cahoituoi4.webp"
+      ],
+      "gia_goc": 650000,
+      "gia_giam": 590000,
+      "tiet_kiem": 60000,
+      "quycach": "Nguyên con 3-5kg/con",
+      "tinh_trang": "Cá tươi ướp đá giao trong ngày",
+      "diadiem": "Thành phố Hồ Chí Minh - Việt Nam",
+      "hsd_baoquan": "5 ngày kể từ ngày đánh bắt, bảo quản 0-4°C",
+      "luu_y": "Không tái đông sản phẩm đã rã đông",
+      "so_luong": 1
+    },
+    {
+      "id": "4",
+      "id_loai": 2,
+      "ten_sp": "Cá Hồi Phi Lê Tươi",
+      "xuat_xu": "Na Uy",
+      "gia": 1260000,
+      "hinh": "./img/phile.webp",
+      "ten_loai": "Nhập khẩu",
+      "hinh_phu": [
+        "./img/phile1.webp",
+        "./img/phile2.webp",
+        "./img/phile3.webp",
+        "./img/phile4.webp"
+      ],
+      "gia_goc": 1380000,
+      "gia_giam": 1260000,
+      "tiet_kiem": 120000,
+      "quycach": "Phi lê 1kg/gói hút chân không",
+      "tinh_trang": "Tươi, chưa qua cấp đông",
+      "diadiem": "Na Uy - Châu Âu",
+      "hsd_baoquan": "7 ngày bảo quản lạnh, -18°C nếu cấp đông",
+      "luu_y": "Không để gần thực phẩm có mùi mạnh",
+      "so_luong": 1
+    },
+    {
+      "id": "5",
+      "id_loai": 2,
+      "ten_sp": "Thân Cá Hồi Phi Lê Tươi",
+      "xuat_xu": "Na Uy",
+      "gia": 370000,
+      "hinh": "./img/thanphile.webp",
+      "ten_loai": "Nhập khẩu",
+      "hinh_phu": [
+        "./img/thanphile1.webp",
+        "./img/thanphile2.webp",
+        "./img/thanphile3.webp",
+        "./img/thanphile4.webp"
+      ],
+      "gia_goc": 420000,
+      "gia_giam": 370000,
+      "tiet_kiem": 50000,
+      "quycach": "Cắt khúc 0.5kg/gói",
+      "tinh_trang": "Tươi, bảo quản mát 0-4°C",
+      "diadiem": "Na Uy - Châu Âu",
+      "hsd_baoquan": "5 ngày kể từ NSX",
+      "luu_y": "Không rã đông nhiều lần",
+      "so_luong": 1
+    },
+    {
+      "id": "6",
+      "id_loai": 3,
+      "ten_sp": "Tôm Càng Xanh Sống",
+      "xuat_xu": "Việt Nam",
+      "gia": 472000,
+      "hinh": "./img/tom-cang-xanh-2de015440edc4ddea5460b3e7883041f-1024x1024.webp",
+      "ten_loai": "Hải sản tươi sống",
+      "hinh_phu": [
+        "./img/tomcang1.webp",
+        "./img/tomcang2.webp",
+        "./img/tomcang3.webp",
+        "./img/tomcang4.webp"
+      ],
+      "gia_goc": 520000,
+      "gia_giam": 472000,
+      "tiet_kiem": 48000,
+      "quycach": "Size 10-12 con/kg",
+      "tinh_trang": "Tôm sống giao tận nơi kèm oxy",
+      "diadiem": "Bến Tre - Việt Nam",
+      "hsd_baoquan": "Bảo quản sống trong nước có oxy",
+      "luu_y": "Không thả vào nước máy trực tiếp",
+      "so_luong": 1
+    },
+    {
+      "id": "7",
+      "id_loai": 3,
+      "ten_sp": "Tôm Hùm Alaska Lớn",
+      "xuat_xu": "Canada",
+      "gia": 1600000,
+      "hinh": "./img/alaska.webp",
+      "ten_loai": "Nhập khẩu",
+      "hinh_phu": [
+        "./img/alaska1.webp",
+        "./img/alaska2.webp",
+        "./img/alaska3.webp",
+        "./img/alaska4.webp"
+      ],
+      "gia_goc": 1750000,
+      "gia_giam": 1600000,
+      "tiet_kiem": 150000,
+      "quycach": "Size 2-3kg/con",
+      "tinh_trang": "Tôm sống nhập khẩu bằng đường hàng không",
+      "diadiem": "Canada - Bắc Mỹ",
+      "hsd_baoquan": "Sống đến 24h sau khi nhận hàng",
+      "luu_y": "Không để tôm trong nước ngọt",
+      "so_luong": 1
+    },
+    {
+      "id": "8",
+      "id_loai": 3,
+      "ten_sp": "Tôm Hùm Xanh Sống",
+      "xuat_xu": "Việt Nam",
+      "gia": 1240000,
+      "hinh": "./img/tom-hum-xanh-73ae42188b734fc7a9ad19c6c468c371-1024x1024.webp",
+      "ten_loai": "Hải sản tươi sống",
+      "hinh_phu": [
+        "./img/tomxanh1.webp",
+        "./img/tomxanh2.webp",
+        "./img/tomxanh3.webp",
+        "./img/tomxanh4.webp"
+      ],
+      "gia_goc": 1380000,
+      "gia_giam": 1240000,
+      "tiet_kiem": 140000,
+      "quycach": "Size 0.8-1.2kg/con",
+      "tinh_trang": "Sống giao kèm thùng oxy",
+      "diadiem": "Khánh Hòa - Việt Nam",
+      "hsd_baoquan": "Sống đến 12h sau khi giao",
+      "luu_y": "Không rã đông sản phẩm sống",
+      "so_luong": 1
+    },
+    {
+      "id": "9",
+      "id_loai": 3,
+      "ten_sp": "Tôm Hùm Bông",
+      "xuat_xu": "Việt Nam",
+      "gia": 748000,
+      "hinh": "./img/tombong.webp",
+      "ten_loai": "Hải sản tươi sống",
+      "hinh_phu": [
+        "./img/tombong1.webp",
+        "./img/tombong2.webp",
+        "./img/tombong3.webp",
+        "./img/tombong4.webp"
+      ],
+      "gia_goc": 830000,
+      "gia_giam": 748000,
+      "tiet_kiem": 82000,
+      "quycach": "Size 600-800g/con",
+      "tinh_trang": "Tươi sống, giao nhanh trong 2h",
+      "diadiem": "Phú Yên - Việt Nam",
+      "hsd_baoquan": "Sống 6-10h sau khi giao",
+      "luu_y": "Không để trong môi trường kín khí",
+      "so_luong": 1
+    },
+    {
+      "id": "10",
+      "id_loai": 3,
+      "ten_sp": "Cua Thịt Cà Mau Sống",
+      "xuat_xu": "Việt Nam",
+      "gia": 348000,
+      "hinh": "./img/cuathit.webp",
+      "ten_loai": "Hải sản tươi sống",
+      "hinh_phu": [
+        "./img/cua1.webp",
+        "./img/cua2.webp",
+        "./img/cua3.webp",
+        "./img/cua4.webp"
+      ],
+      "gia_goc": 390000,
+      "gia_giam": 348000,
+      "tiet_kiem": 42000,
+      "quycach": "Size 3-4 con/kg",
+      "tinh_trang": "Cua sống, thịt chắc",
+      "diadiem": "Cà Mau - Việt Nam",
+      "hsd_baoquan": "Sống 6h kể từ khi giao",
+      "luu_y": "Tránh để cua trong túi kín khí",
+      "so_luong": 1
+    },
+    {
+      "id": "11",
+      "id_loai": 1,
+      "ten_sp": "Cá Ngừ saku",
+      "xuat_xu": "Việt Nam",
+      "gia": 125000,
+      "hinh": "./img/cangu.webp",
+      "ten_loai": "Hải sản đông lạnh",
+      "hinh_phu": [
+        "./img/cangu1.webp",
+        "./img/cangu2.webp",
+        "./img/cangu3.webp",
+        "./img/cangu4.webp"
+      ],
+      "gia_goc": 150000,
+      "gia_giam": 125000,
+      "tiet_kiem": 25000,
+      "quycach": "Cắt khối 200g",
+      "tinh_trang": "Đông lạnh chân không",
+      "diadiem": "TP.HCM - Việt Nam",
+      "hsd_baoquan": "24 tháng ở -18°C",
+      "luu_y": "Không rã đông quá 2 lần",
+      "so_luong": 1
+    },
+    {
+      "id": "12",
+      "id_loai": 1,
+      "ten_sp": "Cá tuyết Alaska",
+      "xuat_xu": "Mỹ",
+      "gia": 2195000,
+      "hinh": "./img/catuyet.webp",
+      "ten_loai": "Hải sản đông lạnh",
+      "hinh_phu": [
+        "./img/catuyet1.webp",
+        "./img/catuyet2.webp",
+        "./img/catuyet3.webp",
+        "./img/catuyet4.webp"
+      ],
+      "gia_goc": 2390000,
+      "gia_giam": 2195000,
+      "tiet_kiem": 195000,
+      "quycach": "Phi lê 1kg",
+      "tinh_trang": "Đông lạnh nhập khẩu",
+      "diadiem": "Alaska - Mỹ",
+      "hsd_baoquan": "24 tháng ở -18°C",
+      "luu_y": "Không rã đông bằng nước nóng",
+      "so_luong": 1
+    },
+    {
+      "id": "13",
+      "id_loai": 1,
+      "ten_sp": "Cá Thu Cắt Khoanh",
+      "xuat_xu": "Việt Nam",
+      "gia": 135000,
+      "hinh": "./img/cathu.webp",
+      "ten_loai": "Hải sản đông lạnh",
+      "hinh_phu": [
+        "./img/cathu1.webp",
+        "./img/cathu2.webp",
+        "./img/cathu3.webp",
+        "./img/cathu4.webp"
+      ],
+      "gia_goc": 155000,
+      "gia_giam": 135000,
+      "tiet_kiem": 20000,
+      "quycach": "Khoanh 0.5kg/gói",
+      "tinh_trang": "Đông lạnh bảo quản chân không",
+      "diadiem": "Khánh Hòa - Việt Nam",
+      "hsd_baoquan": "18 tháng ở -18°C",
+      "luu_y": "Không để tan đá quá lâu",
+      "so_luong": 1
+    },
+    {
+      "id": "14",
+      "id_loai": 1,
+      "ten_sp": "Trứng cá hồi",
+      "xuat_xu": "Nhật Bản",
+      "gia": 175000,
+      "hinh": "./img/trungcahoi.webp",
+      "ten_loai": "Hải sản đông lạnh",
+      "hinh_phu": [
+        "./img/trung1.webp",
+        "./img/trung2.webp",
+        "./img/trung3.webp",
+        "./img/trung4.webp"
+      ],
+      "gia_goc": 210000,
+      "gia_giam": 175000,
+      "tiet_kiem": 35000,
+      "quycach": "100g/hộp",
+      "tinh_trang": "Đông lạnh nhập khẩu",
+      "diadiem": "Tokyo - Nhật Bản",
+      "hsd_baoquan": "24 tháng ở -18°C",
+      "luu_y": "Không rã đông nhiều lần",
+      "so_luong": 1
+    },
+    {
+      "id": "15",
+      "id_loai": 2,
+      "ten_sp": "Mù Tạt Nhật Tươi",
+      "xuat_xu": "Nhật Bản",
+      "gia": 39000,
+      "hinh": "./img/mutat.webp",
+      "ten_loai": "Nhập khẩu",
+      "hinh_phu": [
+        "./img/mutat1.webp",
+        "./img/mutat2.webp",
+        "./img/mutat3.webp",
+        "./img/mutat4.webp"
+      ],
+      "gia_goc": 45000,
+      "gia_giam": 39000,
+      "tiet_kiem": 6000,
+      "quycach": "Tuýp 43g",
+      "tinh_trang": "Tươi, đóng tuýp kín",
+      "diadiem": "Osaka - Nhật Bản",
+      "hsd_baoquan": "12 tháng, để nơi thoáng mát",
+      "luu_y": "Đậy nắp sau khi sử dụng",
+      "so_luong": 1
+    },
+    {
+      "id": "16",
+      "id_loai": 2,
+      "ten_sp": "Mù Tạt Nhật Tươi 2",
+      "xuat_xu": "Nhật Bản",
+      "gia": 390000,
+      "hinh": "./img/mutat.webp",
+      "ten_loai": "Nhập khẩu",
+      "hinh_phu": [
+        "./img/mutat1.webp",
+        "./img/mutat2.webp",
+        "./img/mutat3.webp",
+        "./img/mutat4.webp"
+      ],
+      "gia_goc": 420000,
+      "gia_giam": 390000,
+      "tiet_kiem": 30000,
+      "quycach": "Hộp lớn 500g",
+      "tinh_trang": "Tươi, nhập khẩu chính ngạch",
+      "diadiem": "Tokyo - Nhật Bản",
+      "hsd_baoquan": "12 tháng ở 0-10°C",
+      "luu_y": "Để lạnh sau khi mở nắp",
+      "so_luong": 1
+    },
+    {
+      "id": "17",
+      "id_loai": 1,
+      "ten_sp": "Cá trích ép trứng đỏ",
+      "xuat_xu": "Nhật Bản",
+      "gia": 178000,
+      "hinh": "./img/catrich.webp",
+      "ten_loai": "Hải sản đông lạnh",
+      "hinh_phu": [
+        "./img/catrich1.webp",
+        "./img/catrich2.webp",
+        "./img/catrich3.webp",
+        "./img/catrich4.webp"
+      ],
+      "gia_goc": 210000,
+      "gia_giam": 178000,
+      "tiet_kiem": 32000,
+      "quycach": "200g/gói",
+      "tinh_trang": "Đông lạnh, nhập khẩu chính ngạch",
+      "diadiem": "Tokyo - Nhật Bản",
+      "hsd_baoquan": "24 tháng ở -18°C",
+      "luu_y": "Không để gần sản phẩm có mùi mạnh",
+      "so_luong": 1
+    },
+    {
+      "id": "18",
+      "id_loai": 1,
+      "ten_sp": "ca chep",
+      "xuat_xu": "Nhật Bản",
+      "gia": 11414,
+      "hinh": "./img/catrichvang.webp",
+      "ten_loai": "Hải sản đông lạnh",
+      "hinh_phu": [
+        "./img/catrichvang1.webp",
+        "./img/catrichvang2.webp",
+        "./img/catrichvang3.webp",
+        "./img/catrichvang4.webp"
+      ],
+      "gia_goc": 210000,
+      "gia_giam": 178000,
+      "tiet_kiem": 32000,
+      "quycach": "200g/gói",
+      "tinh_trang": "Đông lạnh, nhập khẩu chính ngạch",
+      "diadiem": "Tokyo - Nhật Bản",
+      "hsd_baoquan": "24 tháng ở -18°C",
+      "luu_y": "Không để gần sản phẩm có mùi mạnh",
+      "so_luong": 1
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "ten_loai": "Hải sản đông lạnh"
+    },
+    {
+      "id": "2",
+      "ten_loai": "100% tươi"
+    },
+    {
+      "id": "3",
+      "ten_loai": "Hải sản nhập khẩu"
+    },
+    {
+      "id": "4",
+      "ten_loai": "Cá hồi"
+    },
+    {
+      "id": "5",
+      "ten_loai": "Hàu sữa"
+    },
+    {
+      "id": "6",
+      "ten_loai": "Ngao sò ốc"
+    },
+    {
+      "id": "7",
+      "ten_loai": "Cua ghẹ"
+    },
+    {
+      "id": "8",
+      "ten_loai": "Tôm các loại"
+    },
+    {
+      "id": "9",
+      "ten_loai": "Mực"
+    },
+    {
+      "id": "10",
+      "ten_loai": "Gia vị sốt"
+    }
+  ],
+  "users": [
+    {
+      "id": "1760893282158",
+      "hoTen": "abcccc",
+      "email": "bao073533@gmail.com",
+      "sdt": "0349087463",
+      "role": "customer"
+    },
+    {
+      "id": "1761010715861",
+      "hoTen": "ababbaaa",
+      "email": "bao073533@gmail.com",
+      "sdt": "0349087463",
+      "role": "customer"
+    },
+    {
+      "id": "1761010778673",
+      "hoTen": "bao",
+      "email": "baobi5724@gmail.com",
+      "sdt": "0349087463",
+      "role": "customer"
+    },
+    {
+      "id": "1761011370742",
+      "hoTen": "baaiiii",
+      "email": "baobi5724@gmail.com",
+      "sdt": "0349087463",
+      "role": "customer"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1760880692960",
+      "hoTen": "abc",
+      "email": "bao073533@gmail.com",
+      "sdt": "0123456789",
+      "diaChi": "12313",
+      "paymentMethod": "Thanh toán khi nhận hàng (COD)",
+      "cart": [
+        {
+          "id": "1",
+          "id_loai": 1,
+          "ten_sp": "Cá hồi xông khói",
+          "xuat_xu": "Việt Nam",
+          "gia": 269000,
+          "hinh": "./img/cahoixongkhoi.webp",
+          "ten_loai": "Hải sản đông lạnh",
+          "hinh_phu": [
+            "./img/tom-cang-xanh-2de015440edc4ddea5460b3e7883041f-1024x1024.webp",
+            "./img/tom2.webp",
+            "./img/tom3.webp",
+            "./img/tom4.webp"
+          ],
+          "gia_goc": 330000,
+          "gia_giam": 269000,
+          "tiet_kiem": 70000,
+          "quycach": "Size 13 - 15 con/kg",
+          "tinh_trang": "Giao sống nước kèm oxi",
+          "diadiem": "Tỉnh Bến Tre - Việt Nam",
+          "hsd_baoquan": "24 tháng kể từ NSX, bảo quản nhiệt độ tốt nhất từ -18°C",
+          "luu_y": "Chênh lệch trọng lượng cắt cho phép +/- 5%",
+          "so_luong": 19
+        },
+        {
+          "id": "2",
+          "id_loai": 2,
+          "ten_sp": "Cá hồi cắt khoanh",
+          "xuat_xu": "Chile",
+          "gia": 160000,
+          "hinh": "./img/catkhoanh.webp",
+          "ten_loai": "Hải sản đông lạnh",
+          "hinh_phu": [
+            "./img/catkhoanh1.webp",
+            "./img/catkhoanh2.webp",
+            "./img/catkhoanh3.webp",
+            "./img/catkhoanh4.webp"
+          ],
+          "gia_goc": 200000,
+          "gia_giam": 160000,
+          "tiet_kiem": 40000,
+          "quycach": "Cắt khoanh, 2 lát/kg",
+          "tinh_trang": "Đông lạnh bảo quản chân không",
+          "diadiem": "Thành phố Hồ Chí Minh - Việt Nam",
+          "hsd_baoquan": "12 tháng kể từ NSX, bảo quản ở nhiệt độ -18°C",
+          "luu_y": "Không rã đông nhiều lần để tránh mất chất lượng sản phẩm",
+          "so_luong": 11
+        },
+        {
+          "id": "4",
+          "id_loai": 2,
+          "ten_sp": "Cá Hồi Phi Lê Tươi",
+          "xuat_xu": "Na Uy",
+          "gia": 1260000,
+          "hinh": "./img/phile.webp",
+          "ten_loai": "Nhập khẩu",
+          "hinh_phu": [
+            "./img/phile1.webp",
+            "./img/phile2.webp",
+            "./img/phile3.webp",
+            "./img/phile4.webp"
+          ],
+          "gia_goc": 1380000,
+          "gia_giam": 1260000,
+          "tiet_kiem": 120000,
+          "quycach": "Phi lê 1kg/gói hút chân không",
+          "tinh_trang": "Tươi, chưa qua cấp đông",
+          "diadiem": "Na Uy - Châu Âu",
+          "hsd_baoquan": "7 ngày bảo quản lạnh, -18°C nếu cấp đông",
+          "luu_y": "Không để gần thực phẩm có mùi mạnh",
+          "so_luong": 16
+        }
+      ],
+      "total": 27061000,
+      "date": "10/19/2025, 8:31:32 PM",
+      "status": "Chờ xác nhận"
+    },
+    {
+      "id": "1760893282175",
+      "hoTen": "abcccc",
+      "email": "bao073533@gmail.com",
+      "sdt": "0349087463",
+      "diaChi": "13123",
+      "paymentMethod": "Thanh toán khi nhận hàng (COD)",
+      "cart": [
+        {
+          "id": "1",
+          "id_loai": 1,
+          "ten_sp": "Cá hồi xông khói",
+          "xuat_xu": "Việt Nam",
+          "gia": 269000,
+          "hinh": "./img/cahoixongkhoi.webp",
+          "ten_loai": "Hải sản đông lạnh",
+          "hinh_phu": [
+            "./img/tom-cang-xanh-2de015440edc4ddea5460b3e7883041f-1024x1024.webp",
+            "./img/tom2.webp",
+            "./img/tom3.webp",
+            "./img/tom4.webp"
+          ],
+          "gia_goc": 330000,
+          "gia_giam": 269000,
+          "tiet_kiem": 70000,
+          "quycach": "Size 13 - 15 con/kg",
+          "tinh_trang": "Giao sống nước kèm oxi",
+          "diadiem": "Tỉnh Bến Tre - Việt Nam",
+          "hsd_baoquan": "24 tháng kể từ NSX, bảo quản nhiệt độ tốt nhất từ -18°C",
+          "luu_y": "Chênh lệch trọng lượng cắt cho phép +/- 5%",
+          "so_luong": 8
+        },
+        {
+          "id": "2",
+          "id_loai": 2,
+          "ten_sp": "Cá hồi cắt khoanh",
+          "xuat_xu": "Chile",
+          "gia": 160000,
+          "hinh": "./img/catkhoanh.webp",
+          "ten_loai": "Hải sản đông lạnh",
+          "hinh_phu": [
+            "./img/catkhoanh1.webp",
+            "./img/catkhoanh2.webp",
+            "./img/catkhoanh3.webp",
+            "./img/catkhoanh4.webp"
+          ],
+          "gia_goc": 200000,
+          "gia_giam": 160000,
+          "tiet_kiem": 40000,
+          "quycach": "Cắt khoanh, 2 lát/kg",
+          "tinh_trang": "Đông lạnh bảo quản chân không",
+          "diadiem": "Thành phố Hồ Chí Minh - Việt Nam",
+          "hsd_baoquan": "12 tháng kể từ NSX, bảo quản ở nhiệt độ -18°C",
+          "luu_y": "Không rã đông nhiều lần để tránh mất chất lượng sản phẩm",
+          "so_luong": 5
+        },
+        {
+          "id": "3",
+          "id_loai": 2,
+          "ten_sp": "Cá Hồi Nguyên Con Tươi",
+          "xuat_xu": "Na Uy",
+          "gia": 590000,
+          "hinh": "./img/cahoituoi.webp",
+          "ten_loai": "Nhập khẩu",
+          "hinh_phu": [
+            "./img/cahoituoi1.webp",
+            "./img/cahoituoi2.webp",
+            "./img/cahoituoi3.webp",
+            "./img/cahoituoi4.webp"
+          ],
+          "gia_goc": 650000,
+          "gia_giam": 590000,
+          "tiet_kiem": 60000,
+          "quycach": "Nguyên con 3-5kg/con",
+          "tinh_trang": "Cá tươi ướp đá giao trong ngày",
+          "diadiem": "Thành phố Hồ Chí Minh - Việt Nam",
+          "hsd_baoquan": "5 ngày kể từ ngày đánh bắt, bảo quản 0-4°C",
+          "luu_y": "Không tái đông sản phẩm đã rã đông",
+          "so_luong": 1
+        }
+      ],
+      "total": 3572000,
+      "date": "10/20/2025, 12:01:22 AM",
+      "status": "Chờ xác nhận"
+    },
+    {
+      "id": "1761010715886",
+      "hoTen": "ababbaaa",
+      "email": "bao073533@gmail.com",
+      "sdt": "0349087463",
+      "diaChi": "asda",
+      "paymentMethod": "Thanh toán khi nhận hàng (COD)",
+      "cart": [
+        {
+          "id": "1",
+          "id_loai": 1,
+          "ten_sp": "Cá hồi xông khói",
+          "xuat_xu": "Việt Nam",
+          "gia": 269000,
+          "hinh": "./img/cahoixongkhoi.webp",
+          "ten_loai": "Hải sản đông lạnh",
+          "hinh_phu": [
+            "./img/tom-cang-xanh-2de015440edc4ddea5460b3e7883041f-1024x1024.webp",
+            "./img/tom2.webp",
+            "./img/tom3.webp",
+            "./img/tom4.webp"
+          ],
+          "gia_goc": 330000,
+          "gia_giam": 269000,
+          "tiet_kiem": 70000,
+          "quycach": "Size 13 - 15 con/kg",
+          "tinh_trang": "Giao sống nước kèm oxi",
+          "diadiem": "Tỉnh Bến Tre - Việt Nam",
+          "hsd_baoquan": "24 tháng kể từ NSX, bảo quản nhiệt độ tốt nhất từ -18°C",
+          "luu_y": "Chênh lệch trọng lượng cắt cho phép +/- 5%",
+          "so_luong": 4
+        },
+        {
+          "id": "2",
+          "id_loai": 2,
+          "ten_sp": "Cá hồi cắt khoanh",
+          "xuat_xu": "Chile",
+          "gia": 160000,
+          "hinh": "./img/catkhoanh.webp",
+          "ten_loai": "Hải sản đông lạnh",
+          "hinh_phu": [
+            "./img/catkhoanh1.webp",
+            "./img/catkhoanh2.webp",
+            "./img/catkhoanh3.webp",
+            "./img/catkhoanh4.webp"
+          ],
+          "gia_goc": 200000,
+          "gia_giam": 160000,
+          "tiet_kiem": 40000,
+          "quycach": "Cắt khoanh, 2 lát/kg",
+          "tinh_trang": "Đông lạnh bảo quản chân không",
+          "diadiem": "Thành phố Hồ Chí Minh - Việt Nam",
+          "hsd_baoquan": "12 tháng kể từ NSX, bảo quản ở nhiệt độ -18°C",
+          "luu_y": "Không rã đông nhiều lần để tránh mất chất lượng sản phẩm",
+          "so_luong": 3
+        }
+      ],
+      "total": 1586000,
+      "date": "10/21/2025, 8:38:35 AM",
+      "status": "Chờ xác nhận"
+    },
+    {
+      "id": "1761010778685",
+      "hoTen": "bao",
+      "email": "baobi5724@gmail.com",
+      "sdt": "0349087463",
+      "diaChi": "1231",
+      "paymentMethod": "Thanh toán khi nhận hàng (COD)",
+      "cart": [
+        {
+          "id": "3",
+          "id_loai": 2,
+          "ten_sp": "Cá Hồi Nguyên Con Tươi",
+          "xuat_xu": "Na Uy",
+          "gia": 590000,
+          "hinh": "./img/cahoituoi.webp",
+          "ten_loai": "Nhập khẩu",
+          "hinh_phu": [
+            "./img/cahoituoi1.webp",
+            "./img/cahoituoi2.webp",
+            "./img/cahoituoi3.webp",
+            "./img/cahoituoi4.webp"
+          ],
+          "gia_goc": 650000,
+          "gia_giam": 590000,
+          "tiet_kiem": 60000,
+          "quycach": "Nguyên con 3-5kg/con",
+          "tinh_trang": "Cá tươi ướp đá giao trong ngày",
+          "diadiem": "Thành phố Hồ Chí Minh - Việt Nam",
+          "hsd_baoquan": "5 ngày kể từ ngày đánh bắt, bảo quản 0-4°C",
+          "luu_y": "Không tái đông sản phẩm đã rã đông",
+          "so_luong": 1
+        },
+        {
+          "id": "4",
+          "id_loai": 2,
+          "ten_sp": "Cá Hồi Phi Lê Tươi",
+          "xuat_xu": "Na Uy",
+          "gia": 1260000,
+          "hinh": "./img/phile.webp",
+          "ten_loai": "Nhập khẩu",
+          "hinh_phu": [
+            "./img/phile1.webp",
+            "./img/phile2.webp",
+            "./img/phile3.webp",
+            "./img/phile4.webp"
+          ],
+          "gia_goc": 1380000,
+          "gia_giam": 1260000,
+          "tiet_kiem": 120000,
+          "quycach": "Phi lê 1kg/gói hút chân không",
+          "tinh_trang": "Tươi, chưa qua cấp đông",
+          "diadiem": "Na Uy - Châu Âu",
+          "hsd_baoquan": "7 ngày bảo quản lạnh, -18°C nếu cấp đông",
+          "luu_y": "Không để gần thực phẩm có mùi mạnh",
+          "so_luong": 1
+        }
+      ],
+      "total": 1880000,
+      "date": "10/21/2025, 8:39:38 AM",
+      "status": "Chờ xác nhận"
+    },
+    {
+      "id": "1761011370758",
+      "hoTen": "baaiiii",
+      "email": "baobi5724@gmail.com",
+      "sdt": "0349087463",
+      "diaChi": "1222",
+      "paymentMethod": "Thanh toán khi nhận hàng (COD)",
+      "cart": [
+        {
+          "id": "1",
+          "id_loai": 1,
+          "ten_sp": "Cá hồi xông khói",
+          "xuat_xu": "Việt Nam",
+          "gia": 269000,
+          "hinh": "./img/cahoixongkhoi.webp",
+          "ten_loai": "Hải sản đông lạnh",
+          "hinh_phu": [
+            "./img/tom-cang-xanh-2de015440edc4ddea5460b3e7883041f-1024x1024.webp",
+            "./img/tom2.webp",
+            "./img/tom3.webp",
+            "./img/tom4.webp"
+          ],
+          "gia_goc": 330000,
+          "gia_giam": 269000,
+          "tiet_kiem": 70000,
+          "quycach": "Size 13 - 15 con/kg",
+          "tinh_trang": "Giao sống nước kèm oxi",
+          "diadiem": "Tỉnh Bến Tre - Việt Nam",
+          "hsd_baoquan": "24 tháng kể từ NSX, bảo quản nhiệt độ tốt nhất từ -18°C",
+          "luu_y": "Chênh lệch trọng lượng cắt cho phép +/- 5%",
+          "so_luong": 1
+        }
+      ],
+      "total": 299000,
+      "date": "10/21/2025, 8:49:30 AM",
+      "status": "Chờ xác nhận"
+    }
+  ]
+}

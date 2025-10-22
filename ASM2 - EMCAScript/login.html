@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng nhập thành viên - Hải Sản Tươi Sống</title>
+    <link rel="stylesheet" href="./css/login.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="login-container">
+      <div class="login-icon">
+        <img src="./img/logo.webp" alt="Biểu tượng hải sản" />
+      </div>
+      <h2>Đăng nhập</h2>
+      <form id="loginForm">
+        <div class="form-group">
+          <input
+            type="text"
+            class="login-username"
+            placeholder="Nhập tên đăng nhập"
+          />
+          <i class="ri-user-line"></i>
+          <span class="error login-username-error"></span>
+        </div>
+        <div class="form-group">
+          <input
+            type="password"
+            class="login-password"
+            placeholder="Nhập mật khẩu"
+          />
+          <i class="ri-lock-line"></i>
+          <span class="error login-password-error"></span>
+        </div>
+        <button type="submit" class="login-btn">ĐĂNG NHẬP</button>
+      </form>
+
+      <div class="links">
+        <a href="#">Quên tên đăng nhập / mật khẩu?</a>
+      </div>
+      <div class="create-account">
+        Chưa có tài khoản? → <a href="register.html">Đăng ký ngay</a>
+      </div>
+    </div>
+
+    <script src="./js/login.js"></script>
+  </body>
+</html>

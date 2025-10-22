@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lọc sản phẩm theo nhiều khoảng giá</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        width: 1170px;
+        margin: 30px auto;
+      }
+
+      h2 {
+        color: #333;
+      }
+
+      .filters label {
+        display: inline-block;
+        background: #f9f9f9;
+        border: 1px solid #ccc;
+        padding: 8px 14px;
+        margin: 5px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .filters input {
+        margin-right: 5px;
+      }
+
+      .filters label:hover {
+        background: #007bff;
+        color: white;
+      }
+
+      .selected-box {
+        background: #f0f8ff;
+        border-left: 5px solid #007bff;
+        padding: 10px 15px;
+        margin: 15px 0 25px;
+        display: none; /* Ẩn mặc định */
+        border-radius: 6px;
+        color: #333;
+        font-weight: 500;
+      }
+
+      .product {
+        border: 1px solid #ddd;
+        padding: 10px;
+        margin: 10px;
+        width: 220px;
+        display: inline-block;
+        text-align: center;
+        border-radius: 6px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+
+      .product h4 {
+        margin: 5px 0;
+        color: #222;
+      }
+
+      .product p {
+        color: #007bff;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Lọc sản phẩm theo giá</h2>
+
+    <div class="filters">
+      <label><input type="checkbox" value="0-500000" /> Dưới 500.000₫</label>
+      <label
+        ><input type="checkbox" value="500000-1000000" /> 500.000₫ -
+        1.000.000₫</label
+      >
+      <label
+        ><input type="checkbox" value="1000000-9999999" /> Trên
+        1.000.000₫</label
+      >
+    </div>
+
+    <div class="selected-box" id="selected-box"></div>
+
+    <div id="product-list"></div>
+
+    <script>
+      const products = [
+        { name: "Áo thun", price: 200000 },
+        { name: "Quần jean", price: 800000 },
+        { name: "Giày sneaker", price: 1500000 },
+        { name: "Áo khoác", price: 1200000 },
+        { name: "Mũ lưỡi trai", price: 300000 },
+        { name: "Túi da", price: 950000 },
+        { name: "Đồng hồ", price: 2500000 },
+      ];
+
+      const list = document.getElementById("product-list");
+      const checkboxes = document.querySelectorAll(".filters input");
+      const selectedBox = document.getElementById("selected-box");
+
+      function renderProducts(items) {
+        list.innerHTML = items.length
+          ? items
+              .map(
+                (p) => `
+            <div class="product">
+              <h4>${p.name}</h4>
+              <p>${p.price.toLocaleString()}₫</p>
+            </div>`
+              )
+              .join("")
+          : "<p>Không có sản phẩm nào trong khoảng giá đã chọn.</p>";
+      }
+
+      // Ban đầu hiển thị tất cả
+      renderProducts(products);
+
+      checkboxes.forEach((cb) => {
+        cb.addEventListener("change", () => {
+          const checked = Array.from(checkboxes)
+            .filter((c) => c.checked)
+            .map((c) => c.value);
+
+          if (checked.length === 0) {
+            // Không chọn gì
+            renderProducts(products);
+            selectedBox.style.display = "none";
+            return;
+          }
+
+          // Gộp các sản phẩm thuộc bất kỳ khoảng giá nào đã chọn
+          const filtered = products.filter((p) => {
+            return checked.some((range) => {
+              const [min, max] = range.split("-").map(Number);
+              return p.price >= min && p.price <= max;
+            });
+          });
+
+          renderProducts(filtered);
+
+          // Hiển thị box thông báo
+          selectedBox.style.display = "block";
+          selectedBox.innerHTML =
+            "Bạn đã chọn: <br>" +
+            checked
+              .map((r) => {
+                const [min, max] = r.split("-").map(Number);
+                if (min === 0) return "Dưới 500.000₫";
+                if (max === 9999999) return "Trên 1.000.000₫";
+                return `${min.toLocaleString()}₫ - ${max.toLocaleString()}₫`;
+              })
+              .join(", ");
+        });
+      });
+    </script>
+  </body>
+</html>

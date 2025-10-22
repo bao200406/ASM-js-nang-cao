@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard - Quản lý sản phẩm & danh mục</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/admin.css" />
+  </head>
+  <body>
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <h2>🛍️ Admin Panel</h2>
+      <div class="menu-item active">
+        <i class="ri-dashboard-line"></i> Dashboard
+      </div>
+
+      <div class="menu-item" data-dropdown="spMenu">
+        <span><i class="ri-shopping-bag-line"></i> Sản phẩm</span
+        ><i class="ri-arrow-down-s-line"></i>
+      </div>
+      <div class="submenu" id="spMenu">
+        <a href="#" id="showProduct">Danh sách sản phẩm</a>
+        <a href="#" id="addProductMenu">Thêm sản phẩm</a>
+      </div>
+
+      <div class="menu-item" data-dropdown="dmMenu">
+        <span><i class="ri-price-tag-3-line"></i> Danh mục</span
+        ><i class="ri-arrow-down-s-line"></i>
+      </div>
+      <div class="submenu" id="dmMenu">
+        <a href="#" id="showCategory">Danh sách danh mục</a>
+        <a href="#" id="addCategoryMenu">Thêm danh mục</a>
+      </div>
+
+      <!-- ✅ THÊM 3 MỤC MỚI -->
+      <div class="menu-item" id="showCustomer">
+        <i class="ri-user-line"></i> Khách hàng
+      </div>
+
+      <div class="menu-item" id="showOrder">
+        <i class="ri-file-list-3-line"></i> Đơn hàng
+      </div>
+
+      <div class="menu-item" id="showStats">
+        <i class="ri-bar-chart-2-line"></i> Thống kê
+      </div>
+      <!-- ✅ HẾT PHẦN THÊM -->
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+      <header>
+        <h1>Trang quản trị</h1>
+        <div class="user" id="userMenu">
+          <img src="https://i.pravatar.cc/100" alt="" />
+          <span>Admin <i class="ri-arrow-down-s-line"></i></span>
+        </div>
+        <div class="dropdown-menu" id="dropdown">
+          <a href="#"><i class="ri-user-line"></i> Hồ sơ</a>
+          <a href="#"><i class="ri-settings-3-line"></i> Cài đặt</a>
+          <a href="#"><i class="ri-logout-circle-line"></i> Đăng xuất</a>
+        </div>
+      </header>
+
+      <section class="dashboard">
+        <!-- KHU VỰC SẢN PHẨM -->
+        <div class="table-container" id="productSection">
+          <div class="table-header">
+            <h2>Danh sách sản phẩm</h2>
+            <div>
+              <input
+                type="text"
+                id="searchProduct"
+                placeholder="Tìm sản phẩm..."
+              />
+              <button id="addBtn">+ Thêm sản phẩm</button>
+            </div>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Hình</th>
+                <th>Tên</th>
+                <th>Giá</th>
+                <th>Hành động</th>
+              </tr>
+            </thead>
+            <tbody id="productTable"></tbody>
+          </table>
+        </div>
+
+        <!-- KHU VỰC DANH MỤC -->
+        <div class="table-container" id="categorySection" style="display: none">
+          <div class="table-header">
+            <h2>Danh sách danh mục</h2>
+            <div>
+              <input
+                type="text"
+                id="searchCategory"
+                placeholder="Tìm danh mục..."
+              />
+              <button id="addCategoryBtn">+ Thêm danh mục</button>
+            </div>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Tên danh mục</th>
+                <th>Mô tả</th>
+                <th>Hành động</th>
+              </tr>
+            </thead>
+            <tbody id="categoryTable"></tbody>
+          </table>
+        </div>
+
+        <!-- ✅ KHU VỰC KHÁCH HÀNG -->
+        <div class="table-container" id="customerSection" style="display: none">
+          <div class="table-header">
+            <h2>Danh sách khách hàng</h2>
+            <input
+              type="text"
+              id="searchCustomer"
+              placeholder="Tìm khách hàng..."
+            />
+          </div>
+          <table id="usersTable">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Họ tên</th>
+                <th>Email</th>
+                <th>Số điện thoại</th>
+                <th>Vai trò</th>
+              </tr>
+            </thead>
+            <tbody id="customerTable"></tbody>
+          </table>
+        </div>
+
+        <!-- ✅ KHU VỰC ĐƠN HÀNG -->
+        <div class="table-container" id="orderSection" style="display: none">
+          <div class="table-header">
+            <h2>Danh sách đơn hàng</h2>
+            <input type="text" id="searchOrder" placeholder="Tìm đơn hàng..." />
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Mã đơn</th>
+                <th>Khách hàng</th>
+                <th>Ngày đặt</th>
+                <th>Tổng tiền</th>
+                <th>Trạng thái</th>
+                <th>Hành động</th>
+              </tr>
+            </thead>
+            <tbody id="orderTable"></tbody>
+          </table>
+        </div>
+
+        <!-- ✅ KHU VỰC THỐNG KÊ -->
+        <div class="stats-section" id="statsSection" style="display: none">
+          <h2>📊 Thống kê tổng hợp</h2>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon">🛒</div>
+              <div class="stat-info">
+                <h3>Tổng sản phẩm được đặt</h3>
+                <p id="totalProducts">0</p>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">💰</div>
+              <div class="stat-info">
+                <h3>Doanh thu</h3>
+                <p id="totalRevenue">0 VNĐ</p>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">📦</div>
+              <div class="stat-info">
+                <h3>Hàng tồn kho</h3>
+                <p id="totalStock">0</p>
+              </div>
+            </div>
+          </div>
+          <div class="bieudo">
+            <!-- Biểu đồ trực quan -->
+            <h2>📈 Biểu đồ</h2>
+            <canvas id="revenueChart" width="400" height="200"></canvas>
+            <!-- <canvas
+              id="categoryChart"
+              width="400"
+              height="200"
+              style="margin-top: 20px"
+            ></canvas> -->
+          </div>
+        </div>
+
+        <!-- ✅ HẾT PHẦN THÊM -->
+      </section>
+    </div>
+
+    <!-- MODAL SẢN PHẨM -->
+    <div class="modal" id="modalProduct">
+      <div class="modal-content">
+        <h3>Thêm sản phẩm</h3>
+        <input type="text" id="ten" placeholder="Tên sản phẩm" />
+        <input type="number" id="gia" placeholder="Giá (VNĐ)" />
+        <input type="file" id="hinh" accept="image/*" />
+        <button id="saveBtn">Lưu sản phẩm</button>
+      </div>
+    </div>
+
+    <!-- MODAL DANH MỤC -->
+    <div class="modal" id="modalCategory">
+      <div class="modal-content">
+        <h3>Thêm danh mục</h3>
+        <input type="text" id="tenLoai" placeholder="Tên danh mục" />
+        <input type="text" id="mota" placeholder="Mô tả danh mục" />
+        <button id="saveCategoryBtn">Lưu danh mục</button>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="./js/admin.js"></script>
+  </body>
+</html>

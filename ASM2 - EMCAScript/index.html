@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- reset -->
+    <link rel="stylesheet" href="./css/reset.css" />
+    <!-- style -->
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <title>Document</title>
+    <!-- data.js -->
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-top-bg">
+        <div class="header-top">
+          <!-- box left -->
+          <div class="header-top-left edit-colors">
+            <i class="fa-solid fa-location-dot"></i>
+            <p class="header-top-left__desc">
+              266 Đội Cấn, P. Liễu Giai, Q. Ba Đình, Hà Nội
+            </p>
+          </div>
+          <!-- box right -->
+          <div class="header-top-right edit-colors">
+            <div class="supports">
+              <i class="fa-solid fa-envelope"></i>
+              <p class="supports__desc">support@sapo.vn</p>
+            </div>
+
+            <!-- likes -->
+            <div class="likes edit-colors">
+              <i class="fa-solid fa-heart"></i>
+              <span class="likes__number">0</span>
+              <p class="likes__desc">Yêu thích</p>
+            </div>
+            <!-- system store -->
+            <div class="system edit-colors">
+              <p class="system">Hệ thống cửa hàng</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <!-- header middle -->
+        <div class="header-middle">
+          <figure>
+            <img src="./img/logo.webp" alt="" class="header-middle__logo" />
+          </figure>
+          <!-- search input -->
+          <div class="search-input">
+            <input
+              type="text"
+              name=""
+              id=""
+              class="search-input__search"
+              placeholder="Bạn muốn tìm kiếm gì?"
+            />
+            <button class="search-input__btn">
+              <i class="fa-solid fa-magnifying-glass"></i>Tìm kiếm
+            </button>
+          </div>
+          <div class="box-time-work-all">
+            <!-- time work -->
+            <div class="box-time-work">
+              <figure>
+                <img
+                  src="./img/xe-oto.webp"
+                  alt=""
+                  class="box-time-work__logo"
+                />
+              </figure>
+              <div class="time-work">
+                <p class="time-work__desc">Thời gian làm việc</p>
+                <p class="time-work__desc">
+                  <span class="time-work__span">8h - 21h</span> (từ thứ 2 - Chủ
+                  Nhật)
+                </p>
+              </div>
+            </div>
+            <!-- time work box 2 -->
+            <div class="box-time-work">
+              <figure>
+                <img
+                  src="./img/xe-oto.webp"
+                  alt=""
+                  class="box-time-work__logo"
+                />
+              </figure>
+              <div class="time-work">
+                <p class="time-work__desc">Thời gian làm việc</p>
+                <figure>
+                  <img
+                    src="./icons/free-ship-2h.webp"
+                    alt=""
+                    class="time-work__logo"
+                  />
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- header bottom -->
+        <div class="header-bottom">
+          <!-- box left -->
+          <div class="box-left">
+            <div class="box-categories">
+              <i class="fa-solid fa-bars"></i>
+              <p class="box-categories__desccategory">Danh mục sản phẩm</p>
+            </div>
+            <div class="product-category-all"></div>
+          </div>
+          <!-- box right -->
+          <div class="box-right">
+            <div class="box-right-top">
+              <!-- nav -->
+              <nav class="navigation">
+                <ul class="list">
+                  <li class="links">
+                    <!-- <a href="" class="links__link">Trang chủ</a>
+                    <a href="" class="links__link">Giới thiệu</a>
+                    <a href="" class="links__link">Sản phẩm</a>
+                    <a href="" class="links__link">Cẩm nang ẩm thực</a>
+                    <a href="" class="links__link">Liên hệ</a> -->
+                  </li>
+                </ul>
+              </nav>
+              <!-- thongtin -->
+
+              <div class="cart-account">
+                <!-- phone -->
+                <div class="phone">
+                  <div class="phone__icon">
+                    <i class="fa-solid fa-phone"></i>
+                  </div>
+                  <span class="phone__number">19006750</span>
+                </div>
+                <!-- cart -->
+                <div class="cart">
+                  <i class="fa-solid fa-cart-shopping"></i>
+                  <span class="cart__number">0</span>
+                  <a href="giohang.html"><p class="cart__desc">Giỏ hàng</p></a>
+                </div>
+                <!-- account -->
+                <a href="register.html">
+                  <div class="account">
+                    <i class="fa-solid fa-user"></i>
+                    <p class="account__desc">Tài khoản</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="box-right-bottom">
+              <figure>
+                <img src="./img/bn1.webp" alt="" class="box-right__banner" />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <div class="container">
+        <div class="banners">
+          <figure>
+            <img src="./img/banner2.webp" alt="" class="banners__bner" />
+          </figure>
+          <figure>
+            <img src="./img/banner3.webp" alt="" class="banners__bner" />
+          </figure>
+        </div>
+        <!-- flash sales -->
+        <div class="flash-sale">
+          <div class="flash-sale-top">
+            <!-- left -->
+            <div class="flash-sale-top__left">
+              <img
+                src="./img/save-icon.webp"
+                alt=""
+                class="flash-sale-top__logo"
+              />
+              <h3 class="flash-sale-top__title">Giờ vàng giảm giá!</h3>
+            </div>
+            <!-- right -->
+            <div class="flash-sale-top__right">
+              <!-- item 1 -->
+              <div class="time-flash">
+                <div class="times">
+                  <span class="times__time">134</span>
+                  <span class="times__date">ngày</span>
+                </div>
+                <div class="dot">:</div>
+              </div>
+              <!-- item 1 -->
+              <div class="time-flash">
+                <div class="times">
+                  <span class="times__time">12</span>
+                  <span class="times__date">giờ</span>
+                </div>
+                <div class="dot">:</div>
+              </div>
+              <!-- item 1 -->
+              <div class="time-flash">
+                <div class="times">
+                  <span class="times__time">30 </span>
+                  <span class="times__date">phút</span>
+                </div>
+                <div class="dot">:</div>
+              </div>
+              <!-- item 1 -->
+              <div class="time-flash">
+                <div class="times">
+                  <span class="times__time">25</span>
+                  <span class="times__date">giây</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- flash sales middle -->
+          <div class="flash-sale-middle">
+            <!-- item1 -->
+            <div class="product-flash product-flash2">
+              <!-- left -->
+              <div class="product-flash__left">
+                <div class="giamgia-yeuthich">
+                  <span class="giamgia-yeuthich__sale">-16%</span>
+                  <i class="fa-regular fa-heart fa-heart-flashsale"></i>
+                </div>
+                <img src="./img/cahoi.webp" alt="" class="cahoi" />
+              </div>
+              <!-- right -->
+              <div class="product-flash__right">
+                <h3 class="title-cahoi">Cá hồi phi lê tươi</h3>
+                <p class="desc-cahoi">Xuất xứ: Na uy</p>
+                <div class="giagoc-giagiam">
+                  <p class="money">1.350.000 đ</p>
+                  <p class="money2">1.650.000 đ</p>
+                </div>
+                <div class="daban">
+                  <span class="soluongban">Đã bán</span>
+                  <span class="number">242</span>
+                </div>
+                <button class="addtocart">Thêm vào giỏ hàng</button>
+              </div>
+            </div>
+            <!-- item1 -->
+            <div class="product-flash product-flash2">
+              <!-- left -->
+              <div class="product-flash__left">
+                <div class="giamgia-yeuthich">
+                  <span class="giamgia-yeuthich__sale">-18%</span>
+                  <i class="fa-regular fa-heart fa-heart-flashsale"></i>
+                </div>
+                <img
+                  src="./img/tom-cang-xanh-2de015440edc4ddea5460b3e7883041f-1024x1024.webp"
+                  alt=""
+                  class="cahoi"
+                />
+              </div>
+              <!-- right -->
+              <div class="product-flash__right">
+                <h3 class="title-cahoi">Tôm càng xanh</h3>
+                <p class="desc-cahoi">Xuất xứ: Việt Nam</p>
+                <div class="giagoc-giagiam">
+                  <p class="money">330.000 đ</p>
+                  <p class="money2">400.000 đ</p>
+                </div>
+                <div class="daban">
+                  <span class="soluongban">Đã bán</span>
+                  <span class="number">122</span>
+                </div>
+                <button class="addtocart">Thêm vào giỏ hàng</button>
+              </div>
+            </div>
+          </div>
+          <!-- flash sales bottom -->
+          <div class="flash-sale-dots">
+            <span class="flash-sale-dots__dot"></span>
+            <span class="flash-sale-dots__dot"></span>
+            <span class="flash-sale-dots__dot"></span>
+            <span class="flash-sale-dots__dot"></span>
+            <span class="flash-sale-dots__dot"></span>
+            <span class="flash-sale-dots__dot"></span>
+            <span class="flash-sale-dots__dot"></span>
+          </div>
+        </div>
+        <!-- danh muc san pham -->
+        <div class="category-products-all">
+          <h2 class="category-products-all__sanpham">Danh mục sản phẩm</h2>
+          <!-- sanpham duoi -->
+          <div class="category-bottom">
+            <!-- item 1 -->
+            <div class="category-bottom__item">
+              <div class="circle">
+                <img
+                  src="./img/fridge.webp"
+                  alt=""
+                  class="category-bottom__icon category-bottom__fridge"
+                />
+              </div>
+              <p class="category-bottom__desc">Hải sản đông lạnh</p>
+            </div>
+            <!-- item 1 -->
+            <div class="category-bottom__item">
+              <div class="circle">
+                <img
+                  src="./img/fish.webp"
+                  alt=""
+                  class="category-bottom__icon"
+                />
+              </div>
+              <p class="category-bottom__desc">100% tươi sống</p>
+            </div>
+            <!-- item 1 -->
+            <div class="category-bottom__item">
+              <div class="circle">
+                <img
+                  src="./img/airplane-mode.webp"
+                  alt=""
+                  class="category-bottom__icon"
+                />
+              </div>
+              <p class="category-bottom__desc">Hải sản nhập khẩu</p>
+            </div>
+            <!-- item 1 -->
+            <div class="category-bottom__item">
+              <div class="circle">
+                <img
+                  src="./img/salmon.webp"
+                  alt=""
+                  class="category-bottom__icon"
+                />
+              </div>
+              <p class="category-bottom__desc">Cá hồi</p>
+            </div>
+            <!-- item 1 -->
+            <div class="category-bottom__item">
+              <div class="circle">
+                <img
+                  src="./img/oyster.webp"
+                  alt=""
+                  class="category-bottom__icon"
+                />
+              </div>
+              <p class="category-bottom__desc">Hàu sữa</p>
+            </div>
+            <!-- item 1 -->
+            <div class="category-bottom__item">
+              <div class="circle">
+                <img
+                  src="./img/seashell.webp"
+                  alt=""
+                  class="category-bottom__icon"
+                />
+              </div>
+              <p class="category-bottom__desc">Ngao, sò, ốc</p>
+            </div>
+
+            <!-- item 1 -->
+            <div class="category-bottom__item">
+              <div class="circle">
+                <img
+                  src="./img/crab.webp"
+                  alt=""
+                  class="category-bottom__icon"
+                />
+              </div>
+              <p class="category-bottom__desc">Cua-ghẹ</p>
+            </div>
+
+            <!-- item 1 -->
+            <div class="category-bottom__item">
+              <div class="circle">
+                <img
+                  src="./img/shrimp.webp"
+                  alt=""
+                  class="category-bottom__icon"
+                />
+              </div>
+              <p class="category-bottom__desc">Tôm các loại</p>
+            </div>
+
+            <!-- item 1 -->
+            <div class="category-bottom__item">
+              <div class="circle">
+                <img
+                  src="./img/squid.webp"
+                  alt=""
+                  class="category-bottom__icon"
+                />
+              </div>
+              <p class="category-bottom__desc">Mực</p>
+            </div>
+
+            <!-- item 1 -->
+            <div class="category-bottom__item">
+              <div class="circle">
+                <img
+                  src="./img/spices.webp"
+                  alt=""
+                  class="category-bottom__icon"
+                />
+              </div>
+              <p class="category-bottom__desc">Gia vị - sốt</p>
+            </div>
+          </div>
+        </div>
+        <!-- Hải sản mới về -->
+        <div class="category-products-all">
+          <h2 class="category-products-all__sanpham">Hải sản mới về</h2>
+          <!-- sanpham duoi -->
+          <div class="category-seafood">
+            <!-- render-sanpham -->
+          </div>
+          <!-- xem tat ca -->
+          <div class="btn-xemall">
+            <button class="addtocart xem-all">Xem tất cả</button>
+          </div>
+        </div>
+        <!-- banner 4 -->
+        <div class="banner4">
+          <figure>
+            <img src="./img/banner4.webp" alt="" class="banner4__bner" />
+          </figure>
+        </div>
+        <!-- Hải sản đông lạnh -->
+        <div class="category-products-all">
+          <h2 class="category-products-all__sanpham">Hải sản đông lạnh</h2>
+          <!-- sanpham duoi -->
+          <div class="category-seafood-donglanh">
+            <!-- hien thi san pham dong lanh -->
+          </div>
+          <!-- xem tat ca -->
+          <div class="btn-xemall">
+            <button class="addtocart xem-all">Xem tất cả</button>
+          </div>
+        </div>
+
+        <!-- banner 5 -->
+        <div class="banner4">
+          <figure>
+            <img src="./img/banner5.webp" alt="" class="banner4__bner" />
+          </figure>
+        </div>
+        <!-- Hải sản nhập khẩu -->
+        <div class="category-products-all">
+          <h2 class="category-products-all__sanpham">Hải sản nhập khẩu</h2>
+          <!-- sanpham duoi -->
+          <div class="category-seafood-donglanh" id="category-haisannhapkhau">
+            <!-- hien thi san pham nhap khau -->
+          </div>
+          <!-- xem tat ca -->
+          <div class="btn-xemall">
+            <button class="addtocart xem-all">Xem tất cả</button>
+          </div>
+        </div>
+
+        <!-- banner 6 -->
+        <div class="banner4">
+          <figure>
+            <img src="./img/baongu.webp" alt="" class="banner4__bner" />
+          </figure>
+        </div>
+
+        <div class="camnangamthuc">
+          <h2 class="camnangamthuc__h2">Cảm nang ẩm thực</h2>
+          <div class="camnangamthuc__list">
+            <!-- item1 -->
+            <div class="camnangamthuc__item">
+              <!-- left -->
+              <div class="camnangamthuc__itemleft">
+                <figure>
+                  <img
+                    src="./img/sochetomhum.webp"
+                    alt=""
+                    class="camnangamthuc__icon"
+                  />
+                </figure>
+              </div>
+              <!-- right -->
+              <div class="camnangamthuc__itemright">
+                <h3 class="camnangamthuc__h3">Cách sơ chế tôm hùm Canada</h3>
+                <div class="scheduel">
+                  <i class="fa-solid fa-calendar-days"></i>
+                  <p class="scheduel__desc">15/02/2025</p>
+                </div>
+                <p class="camnangamthuc__noidung">
+                  1. Nguồn gốc xuất xứ Tôm Hùm Canada có tên gọi gắn với vùng
+                  biển Canada - nơi có thể bắt gặp...
+                </p>
+              </div>
+            </div>
+
+            <!-- item1 -->
+            <div class="camnangamthuc__item">
+              <!-- left -->
+              <div class="camnangamthuc__itemleft">
+                <figure>
+                  <img
+                    src="./img/congthuc.webp"
+                    alt=""
+                    class="camnangamthuc__icon"
+                  />
+                </figure>
+              </div>
+              <!-- right -->
+              <div class="camnangamthuc__itemright">
+                <h3 class="camnangamthuc__h3">Chi Tiết Công Thức Vẹm Xanh</h3>
+                <div class="scheduel">
+                  <i class="fa-solid fa-calendar-days"></i>
+                  <p class="scheduel__desc">13/07/2024</p>
+                </div>
+                <p class="camnangamthuc__noidung">
+                  Các nguyên liệu cần chuẩn bị Vẹm nướng mỡ hành là sự kết hợp
+                  hoàn hảo giữa hương vị thịt vẹm...
+                </p>
+              </div>
+            </div>
+
+            <!-- item1 -->
+            <div class="camnangamthuc__item">
+              <!-- left -->
+              <div class="camnangamthuc__itemleft">
+                <figure>
+                  <img
+                    src="./img/nova.webp"
+                    alt=""
+                    class="camnangamthuc__icon"
+                  />
+                </figure>
+              </div>
+              <!-- right -->
+              <div class="camnangamthuc__itemright">
+                <h3 class="camnangamthuc__h3">Tôm hùm Nova Scotia Canada</h3>
+                <div class="scheduel">
+                  <i class="fa-solid fa-calendar-days"></i>
+                  <p class="scheduel__desc">15/03/2025</p>
+                </div>
+                <p class="camnangamthuc__noidung">
+                  1. Thành phần dinh dưỡng của tôm hùm Nova Scotia Canada Tôm
+                  hùm Nova Scotia Canada không chỉ là món ăn ngon miệng mà...
+                </p>
+              </div>
+            </div>
+
+            <!-- item1 -->
+            <div class="camnangamthuc__item">
+              <!-- left -->
+              <div class="camnangamthuc__itemleft">
+                <figure>
+                  <img
+                    src="./img/sohuyet.webp"
+                    alt=""
+                    class="camnangamthuc__icon"
+                  />
+                </figure>
+              </div>
+              <!-- right -->
+              <div class="camnangamthuc__itemright">
+                <h3 class="camnangamthuc__h3">Cách Làm Sò Huyết Rang Me</h3>
+                <div class="scheduel">
+                  <i class="fa-solid fa-calendar-days"></i>
+                  <p class="scheduel__desc">22/02/2025</p>
+                </div>
+                <p class="camnangamthuc__noidung">
+                  1. Nguyên liệu chuẩn bị món sò huyết rang me Sò huyết rang me
+                  là một trong những món ăn được nhiều...
+                </p>
+              </div>
+            </div>
+
+            <!-- item1 -->
+            <div class="camnangamthuc__item">
+              <!-- left -->
+              <div class="camnangamthuc__itemleft">
+                <figure>
+                  <img
+                    src="./img/tombien.webp"
+                    alt=""
+                    class="camnangamthuc__icon"
+                  />
+                </figure>
+              </div>
+              <!-- right -->
+              <div class="camnangamthuc__itemright">
+                <h3 class="camnangamthuc__h3">Tác Dụng Của Tôm Biển Là Gì?</h3>
+                <div class="scheduel">
+                  <i class="fa-solid fa-calendar-days"></i>
+                  <p class="scheduel__desc">05/07/2025</p>
+                </div>
+                <p class="camnangamthuc__noidung">
+                  9 tác dụng của tôm biển đối với sức khỏe người 1. Giúp giảm
+                  cân hiệu quả với những người có...
+                </p>
+              </div>
+            </div>
+
+            <!-- item1 -->
+            <div class="camnangamthuc__item">
+              <!-- left -->
+              <div class="camnangamthuc__itemleft">
+                <figure>
+                  <img
+                    src="./img/sochetomhum.webp"
+                    alt=""
+                    class="camnangamthuc__icon"
+                  />
+                </figure>
+              </div>
+              <!-- right -->
+              <div class="camnangamthuc__itemright">
+                <h3 class="camnangamthuc__h3">Ốc Gai Nấu Gì Ngon?</h3>
+                <div class="scheduel">
+                  <i class="fa-solid fa-calendar-days"></i>
+                  <p class="scheduel__desc">22/12/2024</p>
+                </div>
+                <p class="camnangamthuc__noidung">
+                  TOP 07 món ăn chế biến từ ốc gai hấp dẫn Ốc gai thuộc loại ốc
+                  biển chứa nhiều chất dinh dưỡng có...
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="camnangamthuc__h2">Thương hiệu</h2>
+        <div class="brand">
+          <figure>
+            <img src="./img/food1.webp" alt="" class="brand__logo" />
+          </figure>
+          <figure>
+            <img src="./img/food2.webp" alt="" class="brand__logo" />
+          </figure>
+          <figure>
+            <img src="./img/food3.webp" alt="" class="brand__logo" />
+          </figure>
+          <figure>
+            <img src="./img/food4.webp" alt="" class="brand__logo" />
+          </figure>
+          <figure>
+            <img src="./img/food5.webp" alt="" class="brand__logo" />
+          </figure>
+        </div>
+      </div>
+    </main>
+    <script src="./js/functions.js"></script>
+    <script>
+      renDerMenu();
+      renderProducts();
+      renderProductsCool();
+      renderProductsNhapKhau(2);
+      renDerCategories();
+    </script>
+  </body>
+</html>

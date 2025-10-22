@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thanh toán - Hải sản tươi ngon</title>
+    <link rel="stylesheet" href="./css/thanhtoan.css" />
+  </head>
+  <body>
+    <header>🐟 THANH TOÁN - HẢI SẢN TƯƠI NGON 🦐</header>
+
+    <div class="checkout-container">
+      <!-- Form thanh toán -->
+      <div class="checkout-form">
+        <h3>THÔNG TIN KHÁCH HÀNG</h3>
+        <form id="checkoutForm" novalidate>
+          <label>Họ và tên</label>
+          <input
+            type="text"
+            id="fullname"
+            placeholder="Nhập họ và tên của bạn"
+          />
+          <div class="error-msg" id="fullnameError"></div>
+
+          <label>Email</label>
+          <input type="email" id="email" placeholder="Nhập email" />
+          <div class="error-msg" id="emailError"></div>
+
+          <label>Địa chỉ giao hàng</label>
+          <input type="text" id="address" placeholder="Số nhà, tên đường" />
+          <div class="error-msg" id="addressError"></div>
+
+          <div class="row">
+            <div>
+              <label>Thành phố</label>
+              <input type="text" id="city" placeholder="TP. Hồ Chí Minh" />
+              <div class="error-msg" id="cityError"></div>
+            </div>
+            <div>
+              <label>Quốc gia</label>
+              <select id="country">
+                <option value="">-- Chọn quốc gia --</option>
+                <option>Việt Nam</option>
+                <option>Hoa Kỳ</option>
+                <option>Nhật Bản</option>
+                <option>Hàn Quốc</option>
+              </select>
+              <div class="error-msg" id="countryError"></div>
+            </div>
+          </div>
+
+          <label>Số điện thoại</label>
+          <input type="tel" id="phone" placeholder="0123 456 789" />
+          <div class="error-msg" id="phoneError"></div>
+
+          <h3>PHƯƠNG THỨC THANH TOÁN</h3>
+          <div class="payment-methods">
+            <div class="payment-option active">
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/2331/2331948.png"
+              />
+              <span>Thanh toán khi nhận hàng (COD)</span>
+            </div>
+            <div class="payment-option">
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/196/196565.png"
+              />
+              <span>Thanh toán bằng thẻ tín dụng / ghi nợ</span>
+            </div>
+            <div class="payment-option">
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/196/196578.png"
+              />
+              <span>Thanh toán qua ví Momo / ZaloPay</span>
+            </div>
+          </div>
+
+          <button type="submit" class="continue-btn">Xác nhận đặt hàng</button>
+        </form>
+      </div>
+
+      <!-- Giỏ hàng -->
+      <div class="checkout-summary">
+        <h3>🛒 GIỎ HÀNG CỦA BẠN</h3>
+        <div class="cart-item">
+          <img src="https://i.imgur.com/nI5w3WQ.jpg" alt="Cá hồi" />
+          <div class="info">
+            <p>Cá hồi phi lê tươi</p>
+          </div>
+          <div class="price">320.000 ₫</div>
+        </div>
+
+        <div class="discount-box">
+          <input type="text" placeholder="Nhập mã giảm giá..." />
+          <button class="apply-btn">Áp dụng</button>
+        </div>
+
+        <div class="summary-line">
+          <span>Tạm tính</span><span>320.000 ₫</span>
+        </div>
+        <div class="summary-line">
+          <span>Phí vận chuyển</span><span>30.000 ₫</span>
+        </div>
+        <div class="summary-line summary-total">
+          <span>Tổng cộng</span><span>350.000 ₫</span>
+        </div>
+      </div>
+    </div>
+
+    <script src="./js/thanhtoan.js"></script>
+  </body>
+</html>

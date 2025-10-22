@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng ký tài khoản - Hải Sản Tươi Ngon</title>
+    <link rel="stylesheet" href="./css/register.css" />
+    <!-- Icon library -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="register-container">
+      <div class="register-icon">
+        <img src="./img/logo.webp" alt="Biểu tượng hải sản" />
+      </div>
+      <h2>Đăng ký</h2>
+      <form>
+        <div class="form-group">
+          <input type="text" class="username" placeholder="Tên đăng nhập" />
+          <i class="ri-user-line"></i>
+          <span class="error username-error"></span>
+        </div>
+
+        <div class="form-group">
+          <input type="email" class="email" placeholder="Email" />
+          <i class="ri-mail-line"></i>
+          <span class="error email-error"></span>
+        </div>
+
+        <div class="form-group">
+          <input type="password" class="password" placeholder="Mật khẩu" />
+          <i class="ri-lock-line"></i>
+          <span class="error password-error"></span>
+        </div>
+
+        <div class="form-group">
+          <input
+            type="password"
+            class="confirm-password"
+            placeholder="Xác nhận mật khẩu"
+          />
+          <i class="ri-lock-password-line"></i>
+          <span class="error confirm-password-error"></span>
+        </div>
+
+        <button type="submit" class="register-btn">ĐĂNG KÝ NGAY</button>
+      </form>
+
+      <div class="links">
+        Đã có tài khoản? <a href="login.html">Đăng nhập</a>
+      </div>
+    </div>
+
+    <script src="./js/validate.js"></script>
+  </body>
+</html>
